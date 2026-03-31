@@ -2,32 +2,150 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Currículum de Cristina</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CB-Design</title>
+  <style>
+    /* Reset básico */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      background: #0a3d62;
+      color: #fff;
+      padding: 1rem;
+      z-index: 1000;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 0 1rem;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f6b93b;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #inicio { background: linear-gradient(135deg, #0a3d62, #3c6382); color: #fff; }
+    #acerca { background: #f1f2f6; }
+    #servicios { background: #dff9fb; }
+    #portfolio { background: #c7ecee; }
+    #contacto { background: #f6e58d; }
+
+    h1, h2 {
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background: #0a3d62;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    footer a {
+      color: #f6b93b;
+      margin: 0 0.5rem;
+      text-decoration: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+      }
+      nav ul li {
+        margin: 0.5rem 0;
+      }
+    }
+  </style>
 </head>
 <body>
   <header>
-    <h1>Cristina [Tu Apellido]</h1>
-    <p>Profesional en [Tu área]</p>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#acerca">Acerca de mí</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <section>
-    <h2>Experiencia</h2>
+  <section id="inicio">
+    <h1>CB-Design</h1>
+    <p>Diseño corporativo y creativo para empresas.</p>
+  </section>
+
+  <section id="acerca">
+    <h2>Acerca de mí</h2>
+    <p>Licenciada en diseño con más de 30 años de experiencia.</p>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
     <ul>
-      <li>Empresa X – Cargo – Año</li>
-      <li>Empresa Y – Cargo – Año</li>
+      <li>Diseño gráfico corporativo</li>
+      <li>Branding y comunicación visual</li>
+      <li>Consultoría en identidad de marca</li>
     </ul>
   </section>
 
-  <section>
-    <h2>Educación</h2>
-    <p>Licenciatura en … – Universidad …</p>
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <p>Galería de proyectos destacados.</p>
   </section>
 
-  <section>
+  <section id="contacto">
     <h2>Contacto</h2>
-    <p>Email: tuemail@ejemplo.com</p>
-    <p>LinkedIn: linkedin.com/in/tuusuario</p>
+    <p>Email: contacto@cb-design.com</p>
+    <p>Teléfono: +54 9 351 xxx xxxx</p>
   </section>
+
+  <footer>
+    <p>Sígueme en redes sociales:</p>
+    <a href="#">LinkedIn</a>
+    <a href="#">Instagram</a>
+    <a href="#">Facebook</a>
+  </footer>
+
+  <script>
+    // Scroll suave al hacer clic en el menú
+    document.querySelectorAll('nav a').forEach(enlace => {
+      enlace.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href'))
+          .scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
 </body>
 </html>
